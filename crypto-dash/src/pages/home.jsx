@@ -2,6 +2,7 @@ import CoinCard from "../components/CoinCard";
 import SelectInput from "../components/SelectInput";
 import FilterInput from "../components/FilterInput";
 import SortSelector from "../components/SortSelector";
+import Spinner from "../components/Spinner";
 
 const HomePage = ({
   coins,
@@ -46,7 +47,7 @@ const HomePage = ({
         <SelectInput setLimit={setLimit} limit={limit} />
         <SortSelector sortBy={sortBy} onSortChange={setSortBy} />
       </div>
-      {loading && "Loading..."}
+      {loading && <Spinner/>}
       {error && <div className="error">{error}</div>}
       {!loading && !error && (
         <main className="grid">

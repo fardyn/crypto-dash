@@ -6,7 +6,7 @@ const FilterInput = ({ filter, onFilterChange }) => {
         value={filter}
         placeholder="Filter Coins By Name Or Symbol"
         onChange={(e) => onFilterChange(e.target.value)}
-        style={{outline: "none"}}
+        style={{ outline: "none" }}
       />
     </div>
   );
